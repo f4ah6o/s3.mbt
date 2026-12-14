@@ -1,0 +1,5 @@
+import {
+  "f4ah6o/s3/crc",
+  "f4ah6o/s3/crypto",
+  "moonbitlang/core/encoding/utf8",
+}
