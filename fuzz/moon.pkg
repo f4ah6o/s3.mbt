@@ -1,0 +1,8 @@
+import {
+  "f4ah6o/s3",
+  "f4ah6o/s3/crc",
+  "f4ah6o/s3/crypto",
+  "f4ah6o/moon-fuzz" @fuzz,
+  "f4ah6o/moon-fuzz/gen",
+  "moonbitlang/core/encoding/utf8",
+}

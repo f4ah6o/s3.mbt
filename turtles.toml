@@ -1,0 +1,9 @@
+# turtles mutation testing configuration for f4ah6o/s3.
+#
+# Run locally:
+#   turtles --dir . --target native --jobs 4 --affected
+#   turtles --dir . --file endpoint.mbt --target native --jobs 4 --affected
+#
+# Test files (*_test.mbt, *_wbtest.mbt) and nested modules (fuzz/) are
+# excluded automatically by turtles.
+operators = ["comparison", "boolean", "arithmetic", "literal", "condition"]

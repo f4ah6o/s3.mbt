@@ -55,6 +55,29 @@ moon fmt
 moon test --target all
 ```
 
+### Mutation Testing (`turtles`)
+
+Mutation testing is configured via `turtles.toml` using [gpui-mbt/turtles.mbt](https://github.com/gpui-mbt/turtles.mbt):
+
+```bash
+moon install f4ah6o/turtles/cmd/turtles@0.5.1
+turtles --dir . --file crc/crc.mbt --target native --jobs 4 --affected --fail-under 100
+turtles --dir . --file endpoint.mbt --target native --jobs 4 --affected --fail-under 85
+turtles --dir . --file signing.mbt --target native --jobs 4 --affected --fail-under 85
+turtles --dir . --file chunked.mbt --target native --jobs 4 --affected --fail-under 90
+```
+
+### Fuzz Testing (`moon-fuzz`)
+
+Pure MoonBit fuzz harnesses live in the nested `fuzz/` module (keeping the root `f4ah6o/s3` module zero-dependency) using [f4ah6o/moon-fuzz](https://github.com/f4ah6o/moon-fuzz):
+
+```bash
+git clone --depth 1 https://github.com/f4ah6o/moon-fuzz.git .moon-fuzz
+moon -C fuzz check --deny-warn
+moon -C fuzz test --target all
+moon -C fuzz run cmd/main
+```
+
 ## License
 
 Apache-2.0 (ported from `shiguredo/s3-rs`, Apache-2.0).
