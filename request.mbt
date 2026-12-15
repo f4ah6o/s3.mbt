@@ -243,8 +243,6 @@ pub fn S3Response::content_length(self : S3Response) -> UInt64? {
 }
 
 ///|
-pub fn S3Response::extract_metadata(
-  self : S3Response,
-) -> Map[String, String]? {
+pub fn S3Response::extract_metadata(self : S3Response) -> Map[String, String]? {
   extract_metadata_headers(self.headers)
 }

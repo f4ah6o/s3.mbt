@@ -37,3 +37,56 @@ jobs:
 
       - name: moon test --release
         run: moon test --target all --release
+
+  fuzz:
+    name: fuzz (moon-fuzz)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout moon-fuzz
+        uses: actions/checkout@v4
+        with:
+          repository: f4ah6o/moon-fuzz
+          path: .moon-fuzz
+
+      - name: Install MoonBit toolchain
+        uses: moonbit-community/setup-moonbit@04293a8a813bfd4b6c2fce22701b52ae1050d100
+
+      - name: moon check (fuzz)
+        run: moon -C fuzz check --deny-warn
+
+      - name: format check (fuzz)
+        run: |
+          moon -C fuzz fmt
+          git diff --exit-code fuzz/
+
+      - name: moon test (fuzz)
+        run: moon -C fuzz test --target all
+
+      - name: run fuzz campaigns
+        run: moon -C fuzz run cmd/main
+
+  mutation:
+    name: mutation (turtles)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install MoonBit toolchain
+        uses: moonbit-community/setup-moonbit@04293a8a813bfd4b6c2fce22701b52ae1050d100
+
+      - name: Install turtles
+        run: moon install f4ah6o/turtles/cmd/turtles@0.5.1
+
+      - name: Mutation test crc/crc.mbt
+        run: turtles --dir . --file crc/crc.mbt --target native --jobs 4 --affected --fail-under 100
+
+      - name: Mutation test endpoint.mbt
+        run: turtles --dir . --file endpoint.mbt --target native --jobs 4 --affected --fail-under 85
+
+      - name: Mutation test signing.mbt
+        run: turtles --dir . --file signing.mbt --target native --jobs 4 --affected --fail-under 85
+
+      - name: Mutation test chunked.mbt
+        run: turtles --dir . --file chunked.mbt --target native --jobs 4 --affected --fail-under 90

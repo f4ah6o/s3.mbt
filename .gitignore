@@ -1,5 +1,6 @@
 target/
 _build/
 .mooncakes/
-*.wasm
-*.js.map
+.turtles/
+.moon-fuzz/
+*.log
