@@ -8,27 +8,27 @@
 // -------------------------------------------------------
 
 ///|
-pub struct GetObjectFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut range : String?
-  priv mut version_id : String?
-  priv mut if_match : String?
-  priv mut if_none_match : String?
-  priv mut if_modified_since : String?
-  priv mut if_unmodified_since : String?
-  priv mut part_number : Int32?
-  priv mut checksum_mode : ChecksumMode?
-  priv mut sse_customer_algorithm : String?
-  priv mut sse_customer_key : String?
-  priv mut sse_customer_key_md5 : String?
-  priv mut response_cache_control : String?
-  priv mut response_content_disposition : String?
-  priv mut response_content_encoding : String?
-  priv mut response_content_language : String?
-  priv mut response_content_type : String?
-  priv mut response_expires : String?
+struct GetObjectFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut range : String?
+  mut version_id : String?
+  mut if_match : String?
+  mut if_none_match : String?
+  mut if_modified_since : String?
+  mut if_unmodified_since : String?
+  mut part_number : Int32?
+  mut checksum_mode : ChecksumMode?
+  mut sse_customer_algorithm : String?
+  mut sse_customer_key : String?
+  mut sse_customer_key_md5 : String?
+  mut response_cache_control : String?
+  mut response_content_disposition : String?
+  mut response_content_encoding : String?
+  mut response_content_language : String?
+  mut response_content_type : String?
+  mut response_expires : String?
 }
 
 ///|
@@ -394,20 +394,20 @@ pub fn GetObjectFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct HeadObjectFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
-  priv mut if_match : String?
-  priv mut if_none_match : String?
-  priv mut if_modified_since : String?
-  priv mut if_unmodified_since : String?
-  priv mut part_number : Int32?
-  priv mut checksum_mode : ChecksumMode?
-  priv mut sse_customer_algorithm : String?
-  priv mut sse_customer_key : String?
-  priv mut sse_customer_key_md5 : String?
+struct HeadObjectFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
+  mut if_match : String?
+  mut if_none_match : String?
+  mut if_modified_since : String?
+  mut if_unmodified_since : String?
+  mut part_number : Int32?
+  mut checksum_mode : ChecksumMode?
+  mut sse_customer_algorithm : String?
+  mut sse_customer_key : String?
+  mut sse_customer_key_md5 : String?
 }
 
 ///|
@@ -678,28 +678,28 @@ pub fn HeadObjectFluentBuilder::parse_response_head(
 // -------------------------------------------------------
 
 ///|
-pub struct PutObjectFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut body : Bytes
-  priv mut content_type : String?
-  priv mut cache_control : String?
-  priv mut content_disposition : String?
-  priv mut content_encoding : String?
-  priv mut content_language : String?
-  priv mut storage_class : StorageClass?
-  priv mut acl : ObjectCannedAcl?
-  priv mut server_side_encryption : ServerSideEncryption?
-  priv mut sse_kms_key_id : String?
-  priv mut sse_customer_algorithm : String?
-  priv mut sse_customer_key : String?
-  priv mut sse_customer_key_md5 : String?
-  priv mut checksum_algorithm : ChecksumAlgorithm?
-  priv mut tagging : String?
-  priv mut if_none_match : String?
-  priv mut if_match : String?
-  priv metadata : Array[(String, String)]
+struct PutObjectFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut body : Bytes
+  mut content_type : String?
+  mut cache_control : String?
+  mut content_disposition : String?
+  mut content_encoding : String?
+  mut content_language : String?
+  mut storage_class : StorageClass?
+  mut acl : ObjectCannedAcl?
+  mut server_side_encryption : ServerSideEncryption?
+  mut sse_kms_key_id : String?
+  mut sse_customer_algorithm : String?
+  mut sse_customer_key : String?
+  mut sse_customer_key_md5 : String?
+  mut checksum_algorithm : ChecksumAlgorithm?
+  mut tagging : String?
+  mut if_none_match : String?
+  mut if_match : String?
+  metadata : Array[(String, String)]
 }
 
 ///|
@@ -1078,12 +1078,12 @@ pub fn PutObjectFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct DeleteObjectFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
-  priv mut bypass_governance_retention : Bool?
+struct DeleteObjectFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
+  mut bypass_governance_retention : Bool?
 }
 
 ///|
@@ -1207,12 +1207,12 @@ pub fn DeleteObjectFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct DeleteObjectsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut delete : Delete?
-  priv mut checksum_algorithm : ChecksumAlgorithm?
-  priv mut bypass_governance_retention : Bool?
+struct DeleteObjectsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut delete : Delete?
+  mut checksum_algorithm : ChecksumAlgorithm?
+  mut bypass_governance_retention : Bool?
 }
 
 ///|
@@ -1388,18 +1388,18 @@ pub fn DeleteObjectsFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct CopyObjectFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut copy_source : String?
-  priv mut metadata_directive : MetadataDirective?
-  priv mut tagging_directive : TaggingDirective?
-  priv mut content_type : String?
-  priv mut storage_class : StorageClass?
-  priv mut acl : ObjectCannedAcl?
-  priv mut server_side_encryption : ServerSideEncryption?
-  priv metadata : Array[(String, String)]
+struct CopyObjectFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut copy_source : String?
+  mut metadata_directive : MetadataDirective?
+  mut tagging_directive : TaggingDirective?
+  mut content_type : String?
+  mut storage_class : StorageClass?
+  mut acl : ObjectCannedAcl?
+  mut server_side_encryption : ServerSideEncryption?
+  metadata : Array[(String, String)]
 }
 
 ///|
@@ -1614,14 +1614,14 @@ pub fn CopyObjectFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct ListObjectsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut prefix : String?
-  priv mut delimiter : String?
-  priv mut marker : String?
-  priv mut max_keys : Int32?
-  priv mut encoding_type : EncodingType?
+struct ListObjectsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut prefix : String?
+  mut delimiter : String?
+  mut marker : String?
+  mut max_keys : Int32?
+  mut encoding_type : EncodingType?
 }
 
 ///|
@@ -1790,16 +1790,16 @@ pub fn ListObjectsFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct ListObjectsV2FluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut prefix : String?
-  priv mut delimiter : String?
-  priv mut continuation_token : String?
-  priv mut start_after : String?
-  priv mut max_keys : Int32?
-  priv mut fetch_owner : Bool?
-  priv mut encoding_type : EncodingType?
+struct ListObjectsV2FluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut prefix : String?
+  mut delimiter : String?
+  mut continuation_token : String?
+  mut start_after : String?
+  mut max_keys : Int32?
+  mut fetch_owner : Bool?
+  mut encoding_type : EncodingType?
 }
 
 ///|
@@ -2004,14 +2004,14 @@ pub fn ListObjectsV2FluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct ListObjectVersionsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut prefix : String?
-  priv mut delimiter : String?
-  priv mut key_marker : String?
-  priv mut version_id_marker : String?
-  priv mut max_keys : Int32?
+struct ListObjectVersionsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut prefix : String?
+  mut delimiter : String?
+  mut key_marker : String?
+  mut version_id_marker : String?
+  mut max_keys : Int32?
 }
 
 ///|
@@ -2235,11 +2235,11 @@ pub fn ListObjectVersionsFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct GetObjectTaggingFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
+struct GetObjectTaggingFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
 }
 
 ///|
@@ -2312,12 +2312,12 @@ pub fn GetObjectTaggingFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutObjectTaggingFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
-  priv mut tag_set : Array[Tag]
+struct PutObjectTaggingFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
+  mut tag_set : Array[Tag]
 }
 
 ///|
@@ -2403,11 +2403,11 @@ pub fn PutObjectTaggingFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteObjectTaggingFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
+struct DeleteObjectTaggingFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
 }
 
 ///|

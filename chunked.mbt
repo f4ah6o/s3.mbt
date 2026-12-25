@@ -13,11 +13,11 @@ let empty_sha256_hex : String = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934
 
 ///|
 /// Signing key and seed signature context for `aws-chunked` streaming payloads.
-pub struct ChunkSigningKey {
-  priv key : Bytes
-  priv scope : String
-  priv amz_date : String
-  priv seed_signature : String
+struct ChunkSigningKey {
+  key : Bytes
+  scope : String
+  amz_date : String
+  seed_signature : String
 }
 
 ///|

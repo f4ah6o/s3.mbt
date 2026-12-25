@@ -8,19 +8,19 @@
 // -------------------------------------------------------
 
 ///|
-pub struct CreateMultipartUploadFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut content_type : String?
-  priv mut storage_class : StorageClass?
-  priv mut acl : ObjectCannedAcl?
-  priv mut server_side_encryption : ServerSideEncryption?
-  priv mut checksum_algorithm : ChecksumAlgorithm?
-  priv mut sse_customer_algorithm : String?
-  priv mut sse_customer_key : String?
-  priv mut sse_customer_key_md5 : String?
-  priv metadata : Array[(String, String)]
+struct CreateMultipartUploadFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut content_type : String?
+  mut storage_class : StorageClass?
+  mut acl : ObjectCannedAcl?
+  mut server_side_encryption : ServerSideEncryption?
+  mut checksum_algorithm : ChecksumAlgorithm?
+  mut sse_customer_algorithm : String?
+  mut sse_customer_key : String?
+  mut sse_customer_key_md5 : String?
+  metadata : Array[(String, String)]
 }
 
 ///|
@@ -239,17 +239,17 @@ pub fn CreateMultipartUploadFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct UploadPartFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut upload_id : String?
-  priv mut part_number : Int32?
-  priv mut body : Bytes
-  priv mut checksum_algorithm : ChecksumAlgorithm?
-  priv mut sse_customer_algorithm : String?
-  priv mut sse_customer_key : String?
-  priv mut sse_customer_key_md5 : String?
+struct UploadPartFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut upload_id : String?
+  mut part_number : Int32?
+  mut body : Bytes
+  mut checksum_algorithm : ChecksumAlgorithm?
+  mut sse_customer_algorithm : String?
+  mut sse_customer_key : String?
+  mut sse_customer_key_md5 : String?
 }
 
 ///|
@@ -462,14 +462,14 @@ pub fn UploadPartFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct UploadPartCopyFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut upload_id : String?
-  priv mut part_number : Int32?
-  priv mut copy_source : String?
-  priv mut copy_source_range : String?
+struct UploadPartCopyFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut upload_id : String?
+  mut part_number : Int32?
+  mut copy_source : String?
+  mut copy_source_range : String?
 }
 
 ///|
@@ -592,12 +592,12 @@ pub fn UploadPartCopyFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct CompleteMultipartUploadFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut upload_id : String?
-  priv mut parts : Array[CompletedPart]
+struct CompleteMultipartUploadFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut upload_id : String?
+  mut parts : Array[CompletedPart]
 }
 
 ///|
@@ -752,11 +752,11 @@ pub fn CompleteMultipartUploadFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct AbortMultipartUploadFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut upload_id : String?
+struct AbortMultipartUploadFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut upload_id : String?
 }
 
 ///|
@@ -850,13 +850,13 @@ pub fn AbortMultipartUploadFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct ListPartsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut upload_id : String?
-  priv mut max_parts : Int32?
-  priv mut part_number_marker : Int32?
+struct ListPartsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut upload_id : String?
+  mut max_parts : Int32?
+  mut part_number_marker : Int32?
 }
 
 ///|
@@ -1004,14 +1004,14 @@ pub fn ListPartsFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct ListMultipartUploadsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut prefix : String?
-  priv mut delimiter : String?
-  priv mut key_marker : String?
-  priv mut upload_id_marker : String?
-  priv mut max_uploads : Int32?
+struct ListMultipartUploadsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut prefix : String?
+  mut delimiter : String?
+  mut key_marker : String?
+  mut upload_id_marker : String?
+  mut max_uploads : Int32?
 }
 
 ///|
