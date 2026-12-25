@@ -6,9 +6,9 @@
 // -------------------------------------------------------
 
 ///|
-pub struct HeadBucketFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct HeadBucketFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -53,12 +53,12 @@ pub fn HeadBucketFluentBuilder::parse_response(
 }
 
 ///|
-pub struct CreateBucketFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut location_constraint : String?
-  priv mut object_lock_enabled : Bool?
-  priv mut object_ownership : ObjectOwnership?
+struct CreateBucketFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut location_constraint : String?
+  mut object_lock_enabled : Bool?
+  mut object_ownership : ObjectOwnership?
 }
 
 ///|
@@ -157,9 +157,9 @@ pub fn CreateBucketFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -204,12 +204,12 @@ pub fn DeleteBucketFluentBuilder::parse_response(
 }
 
 ///|
-pub struct ListBucketsFluentBuilder {
-  priv client : Client
-  priv mut max_buckets : Int32?
-  priv mut continuation_token : String?
-  priv mut prefix : String?
-  priv mut bucket_region : String?
+struct ListBucketsFluentBuilder {
+  client : Client
+  mut max_buckets : Int32?
+  mut continuation_token : String?
+  mut prefix : String?
+  mut bucket_region : String?
 }
 
 ///|
@@ -347,11 +347,11 @@ pub fn ListBucketsFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct GetObjectLegalHoldFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
+struct GetObjectLegalHoldFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
 }
 
 ///|
@@ -425,12 +425,12 @@ pub fn GetObjectLegalHoldFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutObjectLegalHoldFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
-  priv mut status : ObjectLockLegalHoldStatus?
+struct PutObjectLegalHoldFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
+  mut status : ObjectLockLegalHoldStatus?
 }
 
 ///|
@@ -523,11 +523,11 @@ pub fn PutObjectLegalHoldFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetObjectRetentionFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
+struct GetObjectRetentionFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
 }
 
 ///|
@@ -602,14 +602,14 @@ pub fn GetObjectRetentionFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutObjectRetentionFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut key : String?
-  priv mut version_id : String?
-  priv mut mode : ObjectLockMode?
-  priv mut retain_until_date : String?
-  priv mut bypass_governance_retention : Bool?
+struct PutObjectRetentionFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut key : String?
+  mut version_id : String?
+  mut mode : ObjectLockMode?
+  mut retain_until_date : String?
+  mut bypass_governance_retention : Bool?
 }
 
 ///|
@@ -735,9 +735,9 @@ pub fn PutObjectRetentionFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetObjectLockConfigurationFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetObjectLockConfigurationFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -805,11 +805,11 @@ pub fn GetObjectLockConfigurationFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutObjectLockConfigurationFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut object_lock_enabled : String?
-  priv mut default_retention : DefaultRetention?
+struct PutObjectLockConfigurationFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut object_lock_enabled : String?
+  mut default_retention : DefaultRetention?
 }
 
 ///|
@@ -909,9 +909,9 @@ pub fn PutObjectLockConfigurationFluentBuilder::parse_response(
 // -------------------------------------------------------
 
 ///|
-pub struct GetBucketVersioningFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketVersioningFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -961,10 +961,10 @@ pub fn GetBucketVersioningFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketVersioningFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut status : BucketVersioningStatus?
+struct PutBucketVersioningFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut status : BucketVersioningStatus?
 }
 
 ///|
@@ -1032,9 +1032,9 @@ pub fn PutBucketVersioningFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetBucketPolicyFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketPolicyFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1080,10 +1080,10 @@ pub fn GetBucketPolicyFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketPolicyFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut policy : String?
+struct PutBucketPolicyFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut policy : String?
 }
 
 ///|
@@ -1145,9 +1145,9 @@ pub fn PutBucketPolicyFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketPolicyFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketPolicyFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1194,9 +1194,9 @@ pub fn DeleteBucketPolicyFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetBucketTaggingFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketTaggingFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1242,10 +1242,10 @@ pub fn GetBucketTaggingFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketTaggingFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut tag_set : Array[Tag]
+struct PutBucketTaggingFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut tag_set : Array[Tag]
 }
 
 ///|
@@ -1306,9 +1306,9 @@ pub fn PutBucketTaggingFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketTaggingFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketTaggingFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1355,9 +1355,9 @@ pub fn DeleteBucketTaggingFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetBucketCorsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketCorsFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1418,10 +1418,10 @@ pub fn GetBucketCorsFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketCorsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut cors_rules : Array[CorsRule]
+struct PutBucketCorsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut cors_rules : Array[CorsRule]
 }
 
 ///|
@@ -1509,9 +1509,9 @@ pub fn PutBucketCorsFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketCorsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketCorsFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1558,9 +1558,9 @@ pub fn DeleteBucketCorsFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetBucketEncryptionFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketEncryptionFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1628,10 +1628,10 @@ pub fn GetBucketEncryptionFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketEncryptionFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut rules : Array[ServerSideEncryptionRule]
+struct PutBucketEncryptionFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut rules : Array[ServerSideEncryptionRule]
 }
 
 ///|
@@ -1715,9 +1715,9 @@ pub fn PutBucketEncryptionFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketEncryptionFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketEncryptionFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1764,9 +1764,9 @@ pub fn DeleteBucketEncryptionFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetPublicAccessBlockFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetPublicAccessBlockFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1831,10 +1831,10 @@ pub fn GetPublicAccessBlockFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutPublicAccessBlockFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut config : PublicAccessBlockConfiguration?
+struct PutPublicAccessBlockFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut config : PublicAccessBlockConfiguration?
 }
 
 ///|
@@ -1919,9 +1919,9 @@ pub fn PutPublicAccessBlockFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeletePublicAccessBlockFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeletePublicAccessBlockFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -1968,9 +1968,9 @@ pub fn DeletePublicAccessBlockFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetBucketOwnershipControlsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketOwnershipControlsFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -2020,10 +2020,10 @@ pub fn GetBucketOwnershipControlsFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketOwnershipControlsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut object_ownership : ObjectOwnership?
+struct PutBucketOwnershipControlsFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut object_ownership : ObjectOwnership?
 }
 
 ///|
@@ -2094,9 +2094,9 @@ pub fn PutBucketOwnershipControlsFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketOwnershipControlsFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketOwnershipControlsFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -2143,9 +2143,9 @@ pub fn DeleteBucketOwnershipControlsFluentBuilder::parse_response(
 }
 
 ///|
-pub struct GetBucketWebsiteFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct GetBucketWebsiteFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|
@@ -2202,11 +2202,11 @@ pub fn GetBucketWebsiteFluentBuilder::parse_response(
 }
 
 ///|
-pub struct PutBucketWebsiteFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
-  priv mut index_document_suffix : String?
-  priv mut error_document_key : String?
+struct PutBucketWebsiteFluentBuilder {
+  client : Client
+  mut bucket : String?
+  mut index_document_suffix : String?
+  mut error_document_key : String?
 }
 
 ///|
@@ -2300,9 +2300,9 @@ pub fn PutBucketWebsiteFluentBuilder::parse_response(
 }
 
 ///|
-pub struct DeleteBucketWebsiteFluentBuilder {
-  priv client : Client
-  priv mut bucket : String?
+struct DeleteBucketWebsiteFluentBuilder {
+  client : Client
+  mut bucket : String?
 }
 
 ///|

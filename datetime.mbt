@@ -137,8 +137,8 @@ fn unix_timestamp_from_civil(
 
 ///|
 /// UTC datetime used for AWS SigV4 signing.
-pub struct UtcDateTime {
-  priv civil : CivilDateTime
+struct UtcDateTime {
+  civil : CivilDateTime
 }
 
 ///|
